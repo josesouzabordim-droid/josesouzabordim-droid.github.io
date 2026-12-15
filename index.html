@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curioso Story Postagem</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <header><a href="index.html">Curioso Story Postagem</a></header>
+
+  <h1>Ferramenta interna de postagem do canal Curioso Story</h1>
+  <p>O <b>Curioso Story Postagem</b> é um script particular usado só pelo dono do canal do YouTube
+    <a href="https://www.youtube.com/@curiosostory">@curiosostory</a> para enviar e agendar os próprios vídeos.
+    Ele não é vendido nem oferecido a outras pessoas e não acessa nenhum outro canal.</p>
+
+  <div class="yt">
+    <svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><rect width="34" height="24" rx="6" fill="#ff0033"/><path d="M13.5 6.5v11l9.5-5.5z" fill="#fff"/></svg>
+    <span>Usa os <b>YouTube API Services</b></span>
+  </div>
+
+  <h2>O que a ferramenta faz</h2>
+  <ul>
+    <li>Envia um vídeo do computador do dono para o canal dele (<code>videos.insert</code>).</li>
+    <li>Define título, descrição, tags, categoria e o horário de publicação agendada.</li>
+    <li>Aplica a capa (miniatura) do vídeo (<code>thumbnails.set</code>).</li>
+    <li>Confere em qual canal o login foi feito (<code>channels.list</code>).</li>
+  </ul>
+  <p>O login é feito pela tela oficial do Google (OAuth 2.0). A ferramenta não lê dados de espectadores,
+    comentários, estatísticas nem dados de outros canais.</p>
+
+  <nav class="links">
+    <a href="privacidade.html">Política de Privacidade</a>
+    <a href="termos.html">Termos de Serviço</a>
+  </nav>
+
+  <hr>
+  <h2>English</h2>
+  <p><b>Curioso Story Postagem</b> is a private, internal tool used only by the owner of the YouTube channel
+    @curiosostory to upload and schedule their own videos (title, description, tags, category, scheduled
+    publish time and thumbnail). It is not offered to other users and does not access any other channel.
+    It uses YouTube API Services and Google OAuth 2.0 sign-in.</p>
+  <p><a href="privacidade.html#english">Privacy Policy</a> · <a href="termos.html#english">Terms of Service</a></p>
+
+  <footer>
+    <a href="privacidade.html">Política de Privacidade / Privacy Policy</a>
+    <a href="termos.html">Termos de Serviço / Terms of Service</a>
+    <p>Este site não é afiliado ao YouTube nem ao Google. YouTube é uma marca do Google LLC.</p>
+  </footer>
+</main>
+</body>
+</html>
